@@ -1,13 +1,9 @@
 Welcome to the mIRC AutoDL program wiki!  This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!
 
 I. Introduction
-
 II. Setup
-
 III. Usage
-
 IV. Known Issues
-
 V. Future Development
 
 
@@ -39,7 +35,7 @@ In mIRC, follow these steps:
 
 This will allow you to AFK and let my program handle the trusted users list as it goes through the downloads only allowing auto-get for a specific download while that download is running.
 
-###**[Usage]**#
+###**Usage**#
 **Downloading:**
 - Add: Simply add any XDCC bot's name, add the desired packet numbers, and click `Add`.  The download will start automatically.  Packets can be just numbers, or if you wish to include a range, you can do so like this: `15-30`.  Packets should be separated by a comma, a space, or a combination of both.
 - Remove: To remove a download, click the download in the window, then click the `Remove Selected` button.
@@ -53,10 +49,10 @@ This will allow you to AFK and let my program handle the trusted users list as i
 - Download Delay: This is the delay in seconds between download requests.  Default is 5.
 - Nicks:  These menu options allow you to managed your nicknames for bots.  For example, instead of having to type `ThisIsAReallyLongBotName`, you could add a nickname such as `bot1` and use that when adding downloads to the queue.
 
-###**[Known Issues]**#
+###**Known Issues**#
 - No known issues.
 
-###**[Future Development]**#
+###**Future Development**#
 - General UI overhaul
 - Help menu dialog overhaul
 - UI button locking (for visibility of task completion time, and button-spam prevention)
