@@ -16,7 +16,7 @@ AutoDL is a project I conceived to deal with some limitations of the XDCC protoc
 - If you need to interrupt your downloads or quit IRC there is no way to save what you have previously queued.  You have to write down or remember names and packet numbers for the next time you download.  
 - Many casual users of IRC don't or can't remember the syntax for the XDCC protocol.  
 
-My program handles all these issues and adds many quality-of-life options for the user as outlined in the [[Usage Section|Usage]].
+My program handles all these issues and adds many quality-of-life options for the user.
 
 ###**Setup**#
 You can download the compiled DLLs/INI [here](http://www.megafileupload.com/a8d1/mIRCAutoDL.zip).
