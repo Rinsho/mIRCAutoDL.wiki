@@ -55,7 +55,7 @@ This will allow you to AFK and let my program handle the trusted users list as i
 
 ###**Known Issues**#
 - If you close the program while a download is running, the event to remove the current user from your trusted list
-will not work.  In the event this happens, you can manually remove the user by going to `Options`->`DCC`->`Trusted`.
+will not work.  In the event this happens, you can manually remove the user by going to `Options`>`DCC`>`Trusted`.
 
 ###**Future Development**#
 - General UI overhaul  
