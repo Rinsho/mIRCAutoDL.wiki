@@ -13,7 +13,7 @@ V. Future Development
 ---
 
 ###**Introduction**#
-AutoDL is a project I conceived to deal with some limitations of the XDCC protocol as it's commonly used.  
+AutoDL is a project I conceived to deal with some limitations of the XDCC protocol for the downloader (not the bot/server).  
 - You can only request one file at a time.  Many XDCC bots have introduced small queues to help with this issue, but this leads to the following problems.  
 - If you wish to download multiple files, you must either A) manually accept each download, or B) open up your trusted list for however long you are AFK, even if the downloads have completed.  
 - If utilizing a queue, changing what is queued (removing, for instance) requires dumping what you have queued and re-queueing.  It is not a fluid process if multiple files are queued.  
