@@ -47,7 +47,7 @@ This will allow you to AFK and let my program handle the trusted users list as i
 - *Pause:* To paused queued downloads for later, click `Pause Queue`.  
 - *Resume:* To resume a paused queue, click `Resume Queue`.  
 
-###**Settings/Other Options**#
+**Settings/Other Options**
 - *Notifications:* This setting will display any program messages to the status window.  
 - *Retry Failed Download:*  If a download fails, this option will attempt to re-download it instead of moving on.  
 - *Download Delay:* This is the delay in seconds between download requests.  Default is 5.  
