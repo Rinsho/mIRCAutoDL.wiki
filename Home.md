@@ -1,4 +1,6 @@
-Welcome to the mIRC AutoDL program wiki!  This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!
+Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with mIRC v7.32 and I've seen no documented scripting engine changes to indicate it will not work with up to mIRC v7.43.  Enjoy!
+
+*This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!*
 
 I. Introduction  
 II. Setup  
@@ -29,10 +31,13 @@ In mIRC, follow these steps:
 1. Go to `Options`  
 2. Select `DCC`  
 3. Select `Auto-get file` in the `On Send request` section on the right  
+4. Set `If file exists:` to either `Overwrite` or `Resume`, see note below.
 4. Click the `Trusted` button  
 5. Check both `Limit auto-get to trusted users` and `Show get dialog for non-trusted users`  
 
 This will allow you to AFK and let my program handle the trusted users list as it goes through the downloads only allowing auto-get for a specific download while that download is running.
+
+*Note:*  When `Retry Failed Download` option is on, `Cancel` will cause an infinite cancel/restart loop.  `Ask` will require you to tell mIRC what you wish to do manually.  `Overwrite` will automatically overwrite the failed file.  `Resume` will attempt to resume downloading where the file failed.
 
 ###**Usage**#
 **Downloading:**
