@@ -5,10 +5,10 @@ Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with
 *This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!*
 
 [I. Introduction](https://github.com/Rinsho/mIRCAutoDL/wiki#introduction)  
-II. Setup  
-III. Usage  
-IV. Known Issues  
-V. Future Development  
+[II. Setup](https://github.com/Rinsho/mIRCAutoDL/wiki#setup)  
+[III. Usage](https://github.com/Rinsho/mIRCAutoDL/wiki#usage)  
+[IV. Known Issues](https://github.com/Rinsho/mIRCAutoDL/wiki#known-issues)  
+[V. Future Development](https://github.com/Rinsho/mIRCAutoDL/wiki#future-development)  
 
 ---
 
