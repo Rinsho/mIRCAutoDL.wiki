@@ -31,7 +31,7 @@ In mIRC, follow these steps:
 1. Go to `Options`  
 2. Select `DCC`  
 3. Select `Auto-get file` in the `On Send request` section on the right  
-4. Set `If file exists:` to either `Overwrite` or `Resume`, see note below.
+4. Set `If file exists:` to either `Overwrite` or `Resume`, see note below.  
 4. Click the `Trusted` button  
 5. Check both `Limit auto-get to trusted users` and `Show get dialog for non-trusted users`  
 
