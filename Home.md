@@ -10,12 +10,12 @@ V. Future Development
 ---
 
 ###**Introduction**#
-AutoDL is a project I conceived to deal with some limitations of the XDCC protocol as it's commonly used.
-1. You can only request one file at a time.  Many XDCC bots have introduced small queues to help with this issue, but this leads to the following problems.
-2. If you wish to download multiple files, you must either A) manually accept each download, or B) open up your trusted list for however long you are AFK, even if the downloads have completed.
-3. If utilizing a queue, changing what is queued (removing, for instance) requires dumping what you have queued and re-queueing.  It is not a fluid process if multiple files are queued.
-4. If you need to interrupt your downloads or quit IRC there is no way to save what you have previously queued.  You have to write down or remember names and packet numbers for the next time you download.
-5. Many casual users of IRC don't or can't remember the syntax for the XDCC protocol.
+AutoDL is a project I conceived to deal with some limitations of the XDCC protocol as it's commonly used.  
+1. You can only request one file at a time.  Many XDCC bots have introduced small queues to help with this issue, but this leads to the following problems.  
+2. If you wish to download multiple files, you must either A) manually accept each download, or B) open up your trusted list for however long you are AFK, even if the downloads have completed.  
+3. If utilizing a queue, changing what is queued (removing, for instance) requires dumping what you have queued and re-queueing.  It is not a fluid process if multiple files are queued.  
+4. If you need to interrupt your downloads or quit IRC there is no way to save what you have previously queued.  You have to write down or remember names and packet numbers for the next time you download.  
+5. Many casual users of IRC don't or can't remember the syntax for the XDCC protocol.  
 
 My program handles all these issues and adds many quality-of-life options for the user as outlined in the [[Usage Section|Usage]].
 
@@ -26,39 +26,39 @@ Setup is very simple.  Copy the DLLs into your `mirc.exe` directory (example - `
 
 *Pictures coming soon*
 
-In mIRC, follow these steps:
-1. Go to `Options`
-2. Select `DCC`
-3. Select `Auto-get file` in the `On Send request` section on the right
-4. Click the `Trusted` button
-5. Check both `Limit auto-get to trusted users` and `Show get dialog for non-trusted users`
+In mIRC, follow these steps:  
+1. Go to `Options`  
+2. Select `DCC`  
+3. Select `Auto-get file` in the `On Send request` section on the right  
+4. Click the `Trusted` button  
+5. Check both `Limit auto-get to trusted users` and `Show get dialog for non-trusted users`  
 
 This will allow you to AFK and let my program handle the trusted users list as it goes through the downloads only allowing auto-get for a specific download while that download is running.
 
 ###**Usage**#
 **Downloading:**
-- Add: Simply add any XDCC bot's name, add the desired packet numbers, and click `Add`.  The download will start automatically.  Packets can be just numbers, or if you wish to include a range, you can do so like this: `15-30`.  Packets should be separated by a comma, a space, or a combination of both.
-- Remove: To remove a download, click the download in the window, then click the `Remove Selected` button.
-- Clear All: Click `Clear Queue`, which will cancel all queued downloads, and clear the main window.
-- Pause: To paused queued downloads for later, click `Pause Queue`.
-- Resume: To resume a paused queue, click `Resume Queue`.
+- Add: Simply add any XDCC bot's name, add the desired packet numbers, and click `Add`.  The download will start automatically.  Packets can be just numbers, or if you wish to include a range, you can do so like this: `15-30`.  Packets should be separated by a comma, a space, or a combination of both.  
+- Remove: To remove a download, click the download in the window, then click the `Remove Selected` button.  
+- Clear All: Click `Clear Queue`, which will cancel all queued downloads, and clear the main window.  
+- Pause: To paused queued downloads for later, click `Pause Queue`.  
+- Resume: To resume a paused queue, click `Resume Queue`.  
 
 ###**Settings/Other Options**#
-- Notifications: This setting will display any program messages to the status window.
-- Retry Failed Download:  If a download fails, this option will attempt to re-download it instead of moving on.
-- Download Delay: This is the delay in seconds between download requests.  Default is 5.
-- Nicks:  These menu options allow you to managed your nicknames for bots.  For example, instead of having to type `ThisIsAReallyLongBotName`, you could add a nickname such as `bot1` and use that when adding downloads to the queue.
+- Notifications: This setting will display any program messages to the status window.  
+- Retry Failed Download:  If a download fails, this option will attempt to re-download it instead of moving on.  
+- Download Delay: This is the delay in seconds between download requests.  Default is 5.  
+- Nicks:  These menu options allow you to managed your nicknames for bots.  For example, instead of having to type `ThisIsAReallyLongBotName`, you could add a nickname such as `bot1` and use that when adding downloads to the queue.  
 
 ###**Known Issues**#
 - No known issues.
 
 ###**Future Development**#
-- General UI overhaul
-- Help menu dialog overhaul
-- UI button locking (for visibility of task completion time, and button-spam prevention)
-- Moving Join channel to a menu option dialog
-- Including current download statistics window on main UI
-- Improving code for readability and improving commenting
+- General UI overhaul  
+- Help menu dialog overhaul  
+- UI button locking (for visibility of task completion time, and button-spam prevention)  
+- Moving Join channel to a menu option dialog  
+- Including current download statistics window on main UI  
+- Improving code for readability and improving commenting  
 
 
 
