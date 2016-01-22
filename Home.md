@@ -54,7 +54,8 @@ This will allow you to AFK and let my program handle the trusted users list as i
 - *Nicks:*  These menu options allow you to managed your nicknames for bots.  For example, instead of having to type `ThisIsAReallyLongBotName`, you could add a nickname such as `bot1` and use that when adding downloads to the queue.  
 
 ###**Known Issues**#
-- No known issues.
+- If you close the program while a download is running, the event to remove the current user from your trusted list
+will not work.  In the event this happens, you can manually remove the user by going to `Options`->`DCC`->`Trusted`.
 
 ###**Future Development**#
 - General UI overhaul  
