@@ -18,9 +18,9 @@ AutoDL is a project I conceived to deal with some limitations of the XDCC protoc
 - If you wish to download multiple files, you must either A) manually accept each download, or B) open up your trusted list for however long you are AFK, even if the downloads have completed.  
 - If utilizing a queue, changing what is queued (removing, for instance) requires dumping what you have queued and re-queueing.  It is not a fluid process if multiple files are queued.  
 - If you need to interrupt your downloads or quit IRC there is no way to save what you have previously queued.  You have to write down or remember names and packet numbers for the next time you download.  
-- Many casual users of IRC don't or can't remember the syntax for the XDCC protocol.  
+- Many casual users of IRC don't remember the syntax for the XDCC protocol.  
 
-My program handles all these issues and adds many quality-of-life options for the user.
+My program handles all these issues and adds some quality-of-life options for the user.
 
 ###**Setup**#
 You can download the compiled DLLs/INI [here](http://www.megafileupload.com/ekpO/mIRCAutoDL.zip).
