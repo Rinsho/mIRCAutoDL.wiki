@@ -1,10 +1,10 @@
 Welcome to the mIRC AutoDL program wiki!  This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!
 
-I. Introduction
-II. Setup
-III. Usage
-IV. Known Issues
-V. Future Development
+I. Introduction  
+II. Setup  
+III. Usage  
+IV. Known Issues  
+V. Future Development  
 
 
 ---
