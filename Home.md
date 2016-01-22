@@ -1,15 +1,19 @@
 Welcome to the mIRC AutoDL program wiki!  This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!
 
-[[I. Introduction|Introduction]]
-[[II. Setup|Setup]]
-[[III. Usage|Usage]]
-[[IV. Known Issues|Known Issues]]
-[[V. Future Development|Future Development]]  
+I. Introduction
+
+II. Setup
+
+III. Usage
+
+IV. Known Issues
+
+V. Future Development
 
 
 ---
 
-###**[Introduction]**#
+###**Introduction**#
 AutoDL is a project I conceived to deal with some limitations of the XDCC protocol as it's commonly used.
 1. You can only request one file at a time.  Many XDCC bots have introduced small queues to help with this issue, but this leads to the following problems.
 2. If you wish to download multiple files, you must either A) manually accept each download, or B) open up your trusted list for however long you are AFK, even if the downloads have completed.
@@ -19,7 +23,7 @@ AutoDL is a project I conceived to deal with some limitations of the XDCC protoc
 
 My program handles all these issues and adds many quality-of-life options for the user as outlined in the [[Usage Section|Usage]].
 
-###**[Setup]**#
+###**Setup**#
 You can download the compiled DLLs/INI [here](http://www.megafileupload.com/a8d1/mIRCAutoDL.zip).
 
 Setup is very simple.  Copy the DLLs into your `mirc.exe` directory (example - `C:\Program Files (x86)\mIRC`) and the INI into your scripts directory (example - `C:\Users\<UserName>\AppData\Roaming\mIRC\scripts`).  Alternatively, you can open the script editor in mIRC and simply copy/paste into the default `remote.ini` instead of overwriting it.
