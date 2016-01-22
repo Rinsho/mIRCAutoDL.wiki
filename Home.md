@@ -21,7 +21,7 @@ AutoDL is a project I conceived to deal with some limitations of the XDCC protoc
 My program handles all these issues and adds many quality-of-life options for the user.
 
 ###**Setup**#
-You can download the compiled DLLs/INI [here](http://www.megafileupload.com/a8d1/mIRCAutoDL.zip).
+You can download the compiled DLLs/INI [here](http://www.megafileupload.com/ekpO/mIRCAutoDL.zip).
 
 Setup is very simple.  Copy the DLLs into your `mirc.exe` directory (example - `C:\Program Files (x86)\mIRC`) and the INI into your scripts directory (example - `C:\Users\<UserName>\AppData\Roaming\mIRC\scripts`).  Alternatively, you can open the script editor in mIRC and simply copy/paste into the default `remote.ini` instead of overwriting it.
 
