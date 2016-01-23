@@ -27,8 +27,6 @@ You can download the compiled DLLs/INI [here](http://www.megafileupload.com/ekpO
 
 Setup is very simple.  Copy the DLLs into your `mirc.exe` directory (example - `C:\Program Files (x86)\mIRC`) and the INI into your scripts directory (example - `C:\Users\<UserName>\AppData\Roaming\mIRC\scripts`).  Alternatively, you can open the script editor in mIRC and simply copy/paste into the default `remote.ini` instead of overwriting it.
 
-*Pictures coming soon*
-
 In mIRC, follow these steps:  
 1. Go to `Options`  
 2. Select `DCC`  
