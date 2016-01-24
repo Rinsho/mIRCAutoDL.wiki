@@ -1,5 +1,6 @@
 Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with mIRC v7.32 and I've seen no documented scripting engine changes to indicate it will not work with up to mIRC v7.43.  Enjoy!
 
+[Latest Version - 1/23 Update](http://www.megafileupload.com/a9cz/mIRCAutoDL.zip)
 **Requirements:** mIRC v7.32 or later, .NET Framework 4.5
 
 *This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!*
@@ -9,7 +10,7 @@ Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with
 [III. Usage](https://github.com/Rinsho/mIRCAutoDL/wiki#usage)  
 [IV. Known Issues](https://github.com/Rinsho/mIRCAutoDL/wiki#known-issues)  
 [V. Future Development](https://github.com/Rinsho/mIRCAutoDL/wiki#future-development)  
-
+[VI. Updates](https://github.com/Rinsho/mIRCAutoDL/wiki#updates)
 ---
 
 ###**Introduction**#
@@ -23,7 +24,7 @@ AutoDL is a project I conceived to deal with some limitations of the XDCC protoc
 My program handles all these issues and adds some quality-of-life options for the user.
 
 ###**Setup**#
-You can download the compiled DLLs/INI [here](http://www.megafileupload.com/ekpO/mIRCAutoDL.zip).
+You can download the compiled DLLs/INI [here](http://www.megafileupload.com/a9cz/mIRCAutoDL.zip).
 
 Setup is very simple.  Copy the DLLs into your `mirc.exe` directory (example - `C:\Program Files (x86)\mIRC`) and the INI into your scripts directory (example - `C:\Users\<UserName>\AppData\Roaming\mIRC\scripts`).  Alternatively, you can open the script editor in mIRC and simply copy/paste into the default `remote.ini` instead of overwriting it.
 
@@ -65,6 +66,8 @@ will not work.  In the event this happens, you can manually remove the user by g
 - Including current download statistics window on main UI  
 - Improving code for readability and improving commenting  
 
+###**Updates**#
+1/23: Bug fix in GetName() method.
 
 
 
