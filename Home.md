@@ -1,6 +1,6 @@
 Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with mIRC v7.32 and I've seen no documented scripting engine changes to indicate it will not work with up to mIRC v7.43.  Enjoy!
 
-[Latest Version - 1/23 Update](http://www.megafileupload.com/a9cz/mIRCAutoDL.zip)
+[Latest Version - 1/23 Update](http://www.megafileupload.com/a9cz/mIRCAutoDL.zip)  
 **Requirements:** mIRC v7.32 or later, .NET Framework 4.5
 
 *This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!*
