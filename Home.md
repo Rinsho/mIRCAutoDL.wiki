@@ -63,7 +63,7 @@ will not work.  In the event this happens, you can manually remove the user by g
 - UI button locking (for visibility of task completion time, and button-spam prevention)  
 - Moving Join channel to a menu option dialog  
 - Including current download statistics window on main UI  
-- Improving code for readability and improving commenting  
+- Improving code/commenting
 
 ###**Updates**#
 - 1/23: Bug fix in GetName() method.  
