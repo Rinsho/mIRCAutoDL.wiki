@@ -3,7 +3,7 @@ Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with
 [Latest Version - 1/26 Update](http://www.megafileupload.com/iyZr/mIRCAutoDL.zip)  
 **Requirements:** mIRC v7.32 or later, .NET Framework 4.5
 
-*This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done very soon!*
+*This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done soon! Working on an installer at the moment to simplify things!*
 
 [I. Introduction](https://github.com/Rinsho/mIRCAutoDL/wiki#introduction)  
 [II. Setup](https://github.com/Rinsho/mIRCAutoDL/wiki#setup)  
@@ -58,6 +58,7 @@ This will allow you to AFK and let my program handle the trusted users list as i
 will not work.  In the event this happens, you can manually remove the user by going to `Options`>`DCC`>`Trusted` button.
 
 ###**Future Development**#
+- Currently working on a WiX installer!
 - General UI overhaul  
 - Help menu dialog overhaul  
 - UI button locking (for visibility of task completion time, and button-spam prevention)  
