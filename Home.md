@@ -1,9 +1,16 @@
+**IMPORTANT NOTICE:**  The current stable version (6/1 update) will be the final for this build.  I'm re-writing the entire application to be more extensible.  The future build will allow:
+- Custom external UIs via service hosting.  Don't like mine? Make your own!
+- Ability to easily create wrapper DLLs for other IRC clients.  Don't use mIRC?  Not a problem!
+- More flexibility to extend AutoDL.dll without versioning issues.  Don't feel like updating your UI or wrapper for new features?  Don't have to!
+
+Due to this rewrite, the WiX# installer has been postponed until the new version.
+
+---
+
 Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with mIRC v7.32 and I've seen no documented scripting engine changes to indicate it will not work with up to mIRC v7.43.  Enjoy!
 	
-[Latest Version - 1/26 Update](http://www.megafileupload.com/iyZr/mIRCAutoDL.zip)  
+[Latest Version - 6/1 Update](http://www.megafileupload.com/fg9W/mIRCAutoDL.zip)  
 **Requirements:** mIRC v7.32 or later, .NET Framework 4.5
-
-*This wiki is still under construction, so I apologize in advance for missing pictures at this moment.  It will be done soon! Working on an installer at the moment to simplify things!*
 
 [I. Introduction](https://github.com/Rinsho/mIRCAutoDL/wiki#introduction)  
 [II. Setup](https://github.com/Rinsho/mIRCAutoDL/wiki#setup)  
@@ -58,16 +65,12 @@ This will allow you to AFK and let my program handle the trusted users list as i
 will not work.  In the event this happens, you can manually remove the user by going to `Options`>`DCC`>`Trusted` button.
 
 ###**Future Development**#
-- Currently working on a WiX installer!
-- General UI overhaul  
-- Help menu dialog overhaul  
-- UI button locking (for visibility of task completion time, and button-spam prevention)  
-- Moving Join channel to a menu option dialog  
-- Including current download statistics window on main UI  
+- SEE TOP OF WIKI
 
 ###**Updates**#
 - 1/23: Bug fix in GetName() method.  
 - 1/26: Bug fix in remote.ini: on denied download, %QueueComplete not reset preventing further downloads unless program restarted. 
+- 6/1: Bug fix in remote.ini: extraneous separators (space and commas) at the end of the packet string would cause parsing error and return #null.
 
 
 
