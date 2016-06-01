@@ -21,7 +21,7 @@ Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with
 
 ---
 
-###**Introduction**#
+###**Introduction**
 AutoDL is a project I conceived to deal with some limitations of the XDCC protocol for the downloader (not the bot/server).  
 - You can only request one file at a time.  Many XDCC bots have introduced small queues to help with this issue, but this leads to the following problems.  
 - If you wish to download multiple files, you must either A) manually accept each download, or B) open up your trusted list for however long you are AFK, even if the downloads have completed.  
@@ -31,7 +31,7 @@ AutoDL is a project I conceived to deal with some limitations of the XDCC protoc
 
 My program handles all these issues and adds some quality-of-life options for the user.
 
-###**Setup**#  
+###**Setup**  
 Setup is very simple.  Copy the DLLs into your `mirc.exe` directory (example - `C:\Program Files (x86)\mIRC`) and the INI into your scripts directory (example - `C:\Users\<UserName>\AppData\Roaming\mIRC\scripts`).  Alternatively, you can open the script editor in mIRC and simply copy/paste into the default `remote.ini` instead of overwriting it.
 
 In mIRC, follow these steps:  
@@ -46,7 +46,7 @@ This will allow you to AFK and let my program handle the trusted users list as i
 
 *Note:*  When `Retry Failed Download` option is on, `Cancel` will cause an infinite cancel/restart loop.  `Ask` will require you to tell mIRC what you wish to do manually.  `Overwrite` will automatically overwrite the failed file.  `Resume` will attempt to resume downloading where the file failed.
 
-###**Usage**#
+###**Usage**
 **Downloading:**
 - *Add:* Simply add any XDCC bot's name, add the desired packet numbers, and click `Add`.  The download will start automatically.  Packets can be just numbers, or if you wish to include a range, you can do so like this: `15-30`.  Packets should be separated by a comma, a space, or a combination of both.  
 - *Remove:* To remove a download, click the download in the window, then click the `Remove Selected` button.  
@@ -60,14 +60,14 @@ This will allow you to AFK and let my program handle the trusted users list as i
 - *Download Delay:* This is the delay in seconds between download requests.  Default is 5.  
 - *Nicks:*  These menu options allow you to managed your nicknames for bots.  For example, instead of having to type `ThisIsAReallyLongBotName`, you could add a nickname such as `bot1` and use that when adding downloads to the queue.  
 
-###**Known Issues**#
+###**Known Issues**
 - If you close the program while a download is running, the event to remove the current user from your trusted list
 will not work.  In the event this happens, you can manually remove the user by going to `Options`>`DCC`>`Trusted` button.
 
-###**Future Development**#
+###**Future Development**
 - SEE TOP OF WIKI
 
-###**Updates**#
+###**Updates**
 - 1/23: Bug fix in GetName() method.  
 - 1/26: Bug fix in remote.ini: on denied download, %QueueComplete not reset preventing further downloads unless program restarted. 
 - 6/1: Bug fix in remote.ini: extraneous separators (space and commas) at the end of the packet string would cause parsing error and return #null.
