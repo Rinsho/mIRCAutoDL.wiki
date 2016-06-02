@@ -9,7 +9,7 @@ Due to this rewrite, the WiX# installer has been postponed until the new version
 
 Welcome to the mIRC AutoDL program wiki!  This program is confirmed working with mIRC v7.32 and I've seen no documented scripting engine changes to indicate it will not work with up to mIRC v7.43.  Enjoy!
 	
-[Latest Version - 6/1 Update](http://www.megafileupload.com/fg9W/mIRCAutoDL.zip)  
+[Latest Version - 6/1 Update](https://github.com/Rinsho/mIRCAutoDL/releases)  
 **Requirements:** mIRC v7.32 or later, .NET Framework 4.5
 
 [I. Introduction](https://github.com/Rinsho/mIRCAutoDL/wiki#introduction)  
