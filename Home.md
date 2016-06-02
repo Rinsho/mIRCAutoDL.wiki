@@ -44,7 +44,7 @@ In mIRC, follow these steps:
 
 This will allow you to AFK and let my program handle the trusted users list as it goes through the downloads only allowing auto-get for a specific download while that download is running.
 
-*Note:*  When `Retry Failed Download` option is on, `Cancel` will cause an infinite cancel/restart loop.  `Ask` will require you to tell mIRC what you wish to do manually.  `Overwrite` will automatically overwrite the failed file.  `Resume` will attempt to resume downloading where the file failed.
+*Note:*  When `Retry Failed Download` option is turned on in the `AutoDL` program, `Cancel` will cause an infinite cancel/restart loop.  `Ask` will require you to tell `mIRC` what you wish to do manually.  `Overwrite` will automatically overwrite the failed file.  `Resume` will attempt to resume downloading where the file failed.
 
 ###**Usage**
 **Downloading:**
