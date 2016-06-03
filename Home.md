@@ -49,7 +49,7 @@ This will allow you to AFK and let my program handle the trusted users list as i
 ###**Usage**
 **Downloading:**
 - *Add:* Simply add any XDCC bot's name, add the desired packet numbers, and click `Add`.  The download will start automatically.  Packets can be just numbers, or if you wish to include a range, you can do so like this: `15-30`.  Packets should be separated by a comma, a space, or a combination of both.  
-- *Remove:* To remove a download, click the download in the window, then click the `Remove Selected` button.  
+- *Remove:* To remove a download, click the download in the window, then click the `Cancel Selected` button.  
 - *Clear:* Click `Clear Queue`, which will cancel all queued downloads, and clear the main window.  
 - *Pause:* To paused queued downloads for later, click `Pause Queue`.  
 - *Resume:* To resume a paused queue, click `Resume Queue`.  
