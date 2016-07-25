@@ -1,9 +1,4 @@
-**IMPORTANT NOTICE:**  The current stable version (6/1 update) will be the final for this build.  I'm re-writing the entire application to be more extensible.  The future build will allow:
-- Custom external UIs via service hosting.  Don't like mine? Make your own!
-- Ability to easily create wrapper DLLs for other IRC clients.  Don't use mIRC?  Not a problem!
-- More flexibility to extend AutoDL.dll without versioning issues.  Don't feel like updating your UI or wrapper for new features?  Don't have to!
-
-Due to this rewrite, the WiX# installer has been postponed until the new version.
+**IMPORTANT NOTICE:**  v2.0.0 Alpha has been released!  This wiki is in the process of being updated for that release version.  Thank you for your patience, and I hope you enjoy the program!
 
 ---
 
