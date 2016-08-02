@@ -1,4 +1,4 @@
-**NOTICE:**  v2.0.0 Alpha has been released!  Wiki has been updated!  Enjoy!
+**NOTICE:**  A fix with the installer has been uploaded to the [release](https://github.com/Rinsho/mIRCAutoDL/releases/tag/v2.0.0-alpha).  If you had issues installing with a fresh mIRC client, please see the [Updates](https://github.com/Rinsho/mIRCAutoDL/wiki#updates) section below.
 
 ---
 
@@ -81,7 +81,7 @@ Note: Only the WPF GUI and Wix# installer are planned for Beta.  More may be add
 
 
 ###**Updates**
-None currently.
+8/2: Fixed an issue where if a fresh install of mIRC did not generate a default `remote.ini` file the auto-load event for `AutoDL.mrc` would not be installed.  If mIRC does not automatically load the new `remote.ini`, simply go to `Tools > Script Editor > File > Load` and choose `remote.ini`.
 
 
 
